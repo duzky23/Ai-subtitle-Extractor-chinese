@@ -1,0 +1,5 @@
+{
+  "name": "AI Subtitle Extractor",
+  "description": "An application that automatically extracts Chinese subtitles from video or audio files using AI and generates an SRT file.",
+  "requestFramePermissions": []
+}
